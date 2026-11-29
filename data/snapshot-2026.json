@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-11-29T09:53:42.091Z",
+  "savedAt": "2026-11-29T18:31:54.444Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -3280,7 +3280,7 @@
       },
       "venue": "Paycor Stadium",
       "network": "CBS",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:12:NO@CIN"
     },
     "2:12:NYG@IND": {
@@ -3300,7 +3300,7 @@
       },
       "venue": "Lucas Oil Stadium",
       "network": "Fox",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:12:NYG@IND"
     },
     "2:12:NYJ@MIA": {
@@ -3320,7 +3320,7 @@
       },
       "venue": "Hard Rock Stadium",
       "network": "CBS",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:12:NYJ@MIA"
     },
     "2:12:ATL@MIN": {
@@ -3340,7 +3340,7 @@
       },
       "venue": "U.S. Bank Stadium",
       "network": "Fox",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:12:ATL@MIN"
     },
     "2:12:TEN@JAX": {
@@ -3360,7 +3360,7 @@
       },
       "venue": "EverBank Stadium",
       "network": "Fox",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:12:TEN@JAX"
     },
     "2:12:BAL@HOU": {
@@ -3380,7 +3380,7 @@
       },
       "venue": "Reliant Stadium",
       "network": "CBS",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:12:BAL@HOU"
     },
     "2:12:NE@LAC": {
