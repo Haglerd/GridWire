@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-11-30T01:07:21.936Z",
+  "savedAt": "2026-11-30T10:17:42.417Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -3263,6 +3263,126 @@
       "statusName": "STATUS_FINAL",
       "key": "2:11:CIN@WAS"
     },
+    "2:12:CAR@TB": {
+      "ref": "401873094",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 12,
+      "kickoff": "2026-12-01T01:15:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "TB",
+        "name": "Tampa Bay Buccaneers"
+      },
+      "away": {
+        "abbr": "CAR",
+        "name": "Carolina Panthers"
+      },
+      "venue": "Raymond James Stadium",
+      "network": "ESPN",
+      "statusName": "STATUS_SCHEDULED",
+      "key": "2:12:CAR@TB"
+    },
+    "2:12:GB@LAR": {
+      "ref": "401873079",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 12,
+      "kickoff": "2026-11-26T01:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "LAR",
+        "name": "Los Angeles Rams"
+      },
+      "away": {
+        "abbr": "GB",
+        "name": "Green Bay Packers"
+      },
+      "venue": "SoFi Stadium",
+      "network": "Netflix",
+      "statusName": "STATUS_FINAL",
+      "key": "2:12:GB@LAR"
+    },
+    "2:12:CHI@DET": {
+      "ref": "401873081",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 12,
+      "kickoff": "2026-11-26T18:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "DET",
+        "name": "Detroit Lions"
+      },
+      "away": {
+        "abbr": "CHI",
+        "name": "Chicago Bears"
+      },
+      "venue": "Ford Field",
+      "network": "CBS",
+      "statusName": "STATUS_FINAL",
+      "key": "2:12:CHI@DET"
+    },
+    "2:12:PHI@DAL": {
+      "ref": "401873080",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 12,
+      "kickoff": "2026-11-26T21:30:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "DAL",
+        "name": "Dallas Cowboys"
+      },
+      "away": {
+        "abbr": "PHI",
+        "name": "Philadelphia Eagles"
+      },
+      "venue": "AT&T Stadium",
+      "network": "Fox",
+      "statusName": "STATUS_FINAL",
+      "key": "2:12:PHI@DAL"
+    },
+    "2:12:KC@BUF": {
+      "ref": "401873082",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 12,
+      "kickoff": "2026-11-27T01:20:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "BUF",
+        "name": "Buffalo Bills"
+      },
+      "away": {
+        "abbr": "KC",
+        "name": "Kansas City Chiefs"
+      },
+      "venue": "Highmark Stadium",
+      "network": "NBC",
+      "statusName": "STATUS_FINAL",
+      "key": "2:12:KC@BUF"
+    },
+    "2:12:DEN@PIT": {
+      "ref": "401873083",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 12,
+      "kickoff": "2026-11-27T20:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "PIT",
+        "name": "Pittsburgh Steelers"
+      },
+      "away": {
+        "abbr": "DEN",
+        "name": "Denver Broncos"
+      },
+      "venue": "Acrisure Stadium",
+      "network": "Prime Video",
+      "statusName": "STATUS_FINAL",
+      "key": "2:12:DEN@PIT"
+    },
     "2:12:NO@CIN": {
       "ref": "401873087",
       "provider": "espn",
@@ -3460,128 +3580,8 @@
       },
       "venue": "Huntington Bank Field",
       "network": "NBC",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_FINAL",
       "key": "2:12:LV@CLE"
-    },
-    "2:12:GB@LAR": {
-      "ref": "401873079",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 12,
-      "kickoff": "2026-11-26T01:00:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "LAR",
-        "name": "Los Angeles Rams"
-      },
-      "away": {
-        "abbr": "GB",
-        "name": "Green Bay Packers"
-      },
-      "venue": "SoFi Stadium",
-      "network": "Netflix",
-      "statusName": "STATUS_FINAL",
-      "key": "2:12:GB@LAR"
-    },
-    "2:12:CHI@DET": {
-      "ref": "401873081",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 12,
-      "kickoff": "2026-11-26T18:00:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "DET",
-        "name": "Detroit Lions"
-      },
-      "away": {
-        "abbr": "CHI",
-        "name": "Chicago Bears"
-      },
-      "venue": "Ford Field",
-      "network": "CBS",
-      "statusName": "STATUS_FINAL",
-      "key": "2:12:CHI@DET"
-    },
-    "2:12:PHI@DAL": {
-      "ref": "401873080",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 12,
-      "kickoff": "2026-11-26T21:30:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "DAL",
-        "name": "Dallas Cowboys"
-      },
-      "away": {
-        "abbr": "PHI",
-        "name": "Philadelphia Eagles"
-      },
-      "venue": "AT&T Stadium",
-      "network": "Fox",
-      "statusName": "STATUS_FINAL",
-      "key": "2:12:PHI@DAL"
-    },
-    "2:12:KC@BUF": {
-      "ref": "401873082",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 12,
-      "kickoff": "2026-11-27T01:20:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "BUF",
-        "name": "Buffalo Bills"
-      },
-      "away": {
-        "abbr": "KC",
-        "name": "Kansas City Chiefs"
-      },
-      "venue": "Highmark Stadium",
-      "network": "NBC",
-      "statusName": "STATUS_FINAL",
-      "key": "2:12:KC@BUF"
-    },
-    "2:12:DEN@PIT": {
-      "ref": "401873083",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 12,
-      "kickoff": "2026-11-27T20:00:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "PIT",
-        "name": "Pittsburgh Steelers"
-      },
-      "away": {
-        "abbr": "DEN",
-        "name": "Denver Broncos"
-      },
-      "venue": "Acrisure Stadium",
-      "network": "Prime Video",
-      "statusName": "STATUS_FINAL",
-      "key": "2:12:DEN@PIT"
-    },
-    "2:12:CAR@TB": {
-      "ref": "401873094",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 12,
-      "kickoff": "2026-12-01T01:15:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "TB",
-        "name": "Tampa Bay Buccaneers"
-      },
-      "away": {
-        "abbr": "CAR",
-        "name": "Carolina Panthers"
-      },
-      "venue": "Raymond James Stadium",
-      "network": "ESPN",
-      "statusName": "STATUS_SCHEDULED",
-      "key": "2:12:CAR@TB"
     },
     "2:13:KC@LAR": {
       "ref": "401873096",
