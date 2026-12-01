@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-11-30T23:31:50.025Z",
+  "savedAt": "2026-12-01T14:33:58.111Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -3263,26 +3263,6 @@
       "statusName": "STATUS_FINAL",
       "key": "2:11:CIN@WAS"
     },
-    "2:12:CAR@TB": {
-      "ref": "401873094",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 12,
-      "kickoff": "2026-12-01T01:15:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "TB",
-        "name": "Tampa Bay Buccaneers"
-      },
-      "away": {
-        "abbr": "CAR",
-        "name": "Carolina Panthers"
-      },
-      "venue": "Raymond James Stadium",
-      "network": "ESPN",
-      "statusName": "STATUS_SCHEDULED",
-      "key": "2:12:CAR@TB"
-    },
     "2:12:GB@LAR": {
       "ref": "401873079",
       "provider": "espn",
@@ -3582,6 +3562,26 @@
       "network": "NBC",
       "statusName": "STATUS_FINAL",
       "key": "2:12:LV@CLE"
+    },
+    "2:12:CAR@TB": {
+      "ref": "401873094",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 12,
+      "kickoff": "2026-12-01T01:15:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "TB",
+        "name": "Tampa Bay Buccaneers"
+      },
+      "away": {
+        "abbr": "CAR",
+        "name": "Carolina Panthers"
+      },
+      "venue": "Raymond James Stadium",
+      "network": "ESPN",
+      "statusName": "STATUS_FINAL",
+      "key": "2:12:CAR@TB"
     },
     "2:13:KC@LAR": {
       "ref": "401873096",
