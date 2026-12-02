@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-01T14:33:58.111Z",
+  "savedAt": "2026-12-02T12:53:06.751Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -3883,6 +3883,26 @@
       "statusName": "STATUS_SCHEDULED",
       "key": "2:14:MIN@NE"
     },
+    "2:14:KC@CIN": {
+      "ref": "401873119",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 14,
+      "kickoff": "2026-12-13T18:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "CIN",
+        "name": "Cincinnati Bengals"
+      },
+      "away": {
+        "abbr": "KC",
+        "name": "Kansas City Chiefs"
+      },
+      "venue": "Paycor Stadium",
+      "network": "Fox",
+      "statusName": "STATUS_SCHEDULED",
+      "key": "2:14:KC@CIN"
+    },
     "2:14:ATL@CLE": {
       "ref": "401873110",
       "provider": "espn",
@@ -4062,26 +4082,6 @@
       "network": "CBS",
       "statusName": "STATUS_SCHEDULED",
       "key": "2:14:LAC@LV"
-    },
-    "2:14:KC@CIN": {
-      "ref": "401873119",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 14,
-      "kickoff": "2026-12-13T21:25:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "CIN",
-        "name": "Cincinnati Bengals"
-      },
-      "away": {
-        "abbr": "KC",
-        "name": "Kansas City Chiefs"
-      },
-      "venue": "Paycor Stadium",
-      "network": "Fox",
-      "statusName": "STATUS_SCHEDULED",
-      "key": "2:14:KC@CIN"
     },
     "2:14:LAR@SF": {
       "ref": "401873120",
