@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-05T23:51:54.213Z",
+  "savedAt": "2026-12-06T06:01:34.541Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -3583,26 +3583,6 @@
       "statusName": "STATUS_FINAL",
       "key": "2:12:CAR@TB"
     },
-    "2:13:KC@LAR": {
-      "ref": "401873096",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 13,
-      "kickoff": "2026-12-04T01:15:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "LAR",
-        "name": "Los Angeles Rams"
-      },
-      "away": {
-        "abbr": "KC",
-        "name": "Kansas City Chiefs"
-      },
-      "venue": "SoFi Stadium",
-      "network": "Prime Video",
-      "statusName": "STATUS_FINAL",
-      "key": "2:13:KC@LAR"
-    },
     "2:13:DET@ATL": {
       "ref": "401873098",
       "provider": "espn",
@@ -3842,6 +3822,26 @@
       "network": "NBC",
       "statusName": "STATUS_SCHEDULED",
       "key": "2:13:HOU@PIT"
+    },
+    "2:13:KC@LAR": {
+      "ref": "401873096",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 13,
+      "kickoff": "2026-12-04T01:15:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "LAR",
+        "name": "Los Angeles Rams"
+      },
+      "away": {
+        "abbr": "KC",
+        "name": "Kansas City Chiefs"
+      },
+      "venue": "SoFi Stadium",
+      "network": "Prime Video",
+      "statusName": "STATUS_FINAL",
+      "key": "2:13:KC@LAR"
     },
     "2:13:DAL@SEA": {
       "ref": "401873108",
