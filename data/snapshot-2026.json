@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-06T22:38:51.661Z",
+  "savedAt": "2026-12-07T04:01:07.278Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -3583,85 +3583,25 @@
       "statusName": "STATUS_FINAL",
       "key": "2:12:CAR@TB"
     },
-    "2:13:MIA@DEN": {
-      "ref": "401873103",
+    "2:13:HOU@PIT": {
+      "ref": "401873107",
       "provider": "espn",
       "seasonType": 2,
       "week": 13,
-      "kickoff": "2026-12-06T21:05:00.000Z",
+      "kickoff": "2026-12-07T01:20:00.000Z",
       "timeTBD": false,
       "home": {
-        "abbr": "DEN",
-        "name": "Denver Broncos"
+        "abbr": "PIT",
+        "name": "Pittsburgh Steelers"
       },
       "away": {
-        "abbr": "MIA",
-        "name": "Miami Dolphins"
+        "abbr": "HOU",
+        "name": "Houston Texans"
       },
-      "venue": "Empower Field at Mile High",
-      "network": "Fox",
-      "statusName": "STATUS_HALFTIME",
-      "key": "2:13:MIA@DEN"
-    },
-    "2:13:PHI@ARI": {
-      "ref": "401873104",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 13,
-      "kickoff": "2026-12-06T21:05:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "ARI",
-        "name": "Arizona Cardinals"
-      },
-      "away": {
-        "abbr": "PHI",
-        "name": "Philadelphia Eagles"
-      },
-      "venue": "State Farm Stadium",
-      "network": "Fox",
-      "statusName": "STATUS_HALFTIME",
-      "key": "2:13:PHI@ARI"
-    },
-    "2:13:CAR@MIN": {
-      "ref": "401873106",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 13,
-      "kickoff": "2026-12-06T21:25:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "MIN",
-        "name": "Minnesota Vikings"
-      },
-      "away": {
-        "abbr": "CAR",
-        "name": "Carolina Panthers"
-      },
-      "venue": "U.S. Bank Stadium",
-      "network": "CBS",
+      "venue": "Acrisure Stadium",
+      "network": "NBC",
       "statusName": "STATUS_IN_PROGRESS",
-      "key": "2:13:CAR@MIN"
-    },
-    "2:13:BUF@NE": {
-      "ref": "401873105",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 13,
-      "kickoff": "2026-12-06T21:25:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "NE",
-        "name": "New England Patriots"
-      },
-      "away": {
-        "abbr": "BUF",
-        "name": "Buffalo Bills"
-      },
-      "venue": "Gillette Stadium",
-      "network": "CBS",
-      "statusName": "STATUS_IN_PROGRESS",
-      "key": "2:13:BUF@NE"
+      "key": "2:13:HOU@PIT"
     },
     "2:13:DET@ATL": {
       "ref": "401873098",
@@ -3803,25 +3743,85 @@
       "statusName": "STATUS_FINAL",
       "key": "2:13:LAC@TB"
     },
-    "2:13:HOU@PIT": {
-      "ref": "401873107",
+    "2:13:MIA@DEN": {
+      "ref": "401873103",
       "provider": "espn",
       "seasonType": 2,
       "week": 13,
-      "kickoff": "2026-12-07T01:20:00.000Z",
+      "kickoff": "2026-12-06T21:05:00.000Z",
       "timeTBD": false,
       "home": {
-        "abbr": "PIT",
-        "name": "Pittsburgh Steelers"
+        "abbr": "DEN",
+        "name": "Denver Broncos"
       },
       "away": {
-        "abbr": "HOU",
-        "name": "Houston Texans"
+        "abbr": "MIA",
+        "name": "Miami Dolphins"
       },
-      "venue": "Acrisure Stadium",
-      "network": "NBC",
-      "statusName": "STATUS_SCHEDULED",
-      "key": "2:13:HOU@PIT"
+      "venue": "Empower Field at Mile High",
+      "network": "Fox",
+      "statusName": "STATUS_FINAL",
+      "key": "2:13:MIA@DEN"
+    },
+    "2:13:PHI@ARI": {
+      "ref": "401873104",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 13,
+      "kickoff": "2026-12-06T21:05:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "ARI",
+        "name": "Arizona Cardinals"
+      },
+      "away": {
+        "abbr": "PHI",
+        "name": "Philadelphia Eagles"
+      },
+      "venue": "State Farm Stadium",
+      "network": "Fox",
+      "statusName": "STATUS_FINAL",
+      "key": "2:13:PHI@ARI"
+    },
+    "2:13:CAR@MIN": {
+      "ref": "401873106",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 13,
+      "kickoff": "2026-12-06T21:25:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "MIN",
+        "name": "Minnesota Vikings"
+      },
+      "away": {
+        "abbr": "CAR",
+        "name": "Carolina Panthers"
+      },
+      "venue": "U.S. Bank Stadium",
+      "network": "CBS",
+      "statusName": "STATUS_FINAL",
+      "key": "2:13:CAR@MIN"
+    },
+    "2:13:BUF@NE": {
+      "ref": "401873105",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 13,
+      "kickoff": "2026-12-06T21:25:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "NE",
+        "name": "New England Patriots"
+      },
+      "away": {
+        "abbr": "BUF",
+        "name": "Buffalo Bills"
+      },
+      "venue": "Gillette Stadium",
+      "network": "CBS",
+      "statusName": "STATUS_FINAL",
+      "key": "2:13:BUF@NE"
     },
     "2:13:KC@LAR": {
       "ref": "401873096",
