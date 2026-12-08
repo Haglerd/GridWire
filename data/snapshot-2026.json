@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-08T04:54:51.593Z",
+  "savedAt": "2026-12-08T16:15:35.199Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -3583,26 +3583,6 @@
       "statusName": "STATUS_FINAL",
       "key": "2:12:CAR@TB"
     },
-    "2:13:DAL@SEA": {
-      "ref": "401873108",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 13,
-      "kickoff": "2026-12-08T01:15:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "SEA",
-        "name": "Seattle Seahawks"
-      },
-      "away": {
-        "abbr": "DAL",
-        "name": "Dallas Cowboys"
-      },
-      "venue": "Lumen Field",
-      "network": "ESPN",
-      "statusName": "STATUS_FINAL",
-      "key": "2:13:DAL@SEA"
-    },
     "2:13:KC@LAR": {
       "ref": "401873096",
       "provider": "espn",
@@ -3862,6 +3842,26 @@
       "network": "NBC",
       "statusName": "STATUS_FINAL",
       "key": "2:13:HOU@PIT"
+    },
+    "2:13:DAL@SEA": {
+      "ref": "401873108",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 13,
+      "kickoff": "2026-12-08T01:15:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "SEA",
+        "name": "Seattle Seahawks"
+      },
+      "away": {
+        "abbr": "DAL",
+        "name": "Dallas Cowboys"
+      },
+      "venue": "Lumen Field",
+      "network": "ESPN",
+      "statusName": "STATUS_FINAL",
+      "key": "2:13:DAL@SEA"
     },
     "2:14:MIN@NE": {
       "ref": "401873109",
