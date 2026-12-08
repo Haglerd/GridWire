@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-07T15:58:14.536Z",
+  "savedAt": "2026-12-08T04:54:51.593Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -3600,7 +3600,7 @@
       },
       "venue": "Lumen Field",
       "network": "ESPN",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_FINAL",
       "key": "2:13:DAL@SEA"
     },
     "2:13:KC@LAR": {
