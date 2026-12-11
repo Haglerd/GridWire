@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-10T21:14:31.032Z",
+  "savedAt": "2026-12-11T11:01:53.191Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -3880,7 +3880,7 @@
       },
       "venue": "Gillette Stadium",
       "network": "Prime Video",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_FINAL",
       "key": "2:14:MIN@NE"
     },
     "2:14:KC@CIN": {
