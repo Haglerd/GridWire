@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-12T19:57:19.698Z",
+  "savedAt": "2026-12-13T08:25:41.138Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -3863,26 +3863,6 @@
       "statusName": "STATUS_FINAL",
       "key": "2:13:DAL@SEA"
     },
-    "2:14:MIN@NE": {
-      "ref": "401873109",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 14,
-      "kickoff": "2026-12-11T01:15:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "NE",
-        "name": "New England Patriots"
-      },
-      "away": {
-        "abbr": "MIN",
-        "name": "Minnesota Vikings"
-      },
-      "venue": "Gillette Stadium",
-      "network": "Prime Video",
-      "statusName": "STATUS_FINAL",
-      "key": "2:14:MIN@NE"
-    },
     "2:14:KC@CIN": {
       "ref": "401873119",
       "provider": "espn",
@@ -4142,6 +4122,26 @@
       "network": "NBC",
       "statusName": "STATUS_SCHEDULED",
       "key": "2:14:BUF@GB"
+    },
+    "2:14:MIN@NE": {
+      "ref": "401873109",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 14,
+      "kickoff": "2026-12-11T01:15:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "NE",
+        "name": "New England Patriots"
+      },
+      "away": {
+        "abbr": "MIN",
+        "name": "Minnesota Vikings"
+      },
+      "venue": "Gillette Stadium",
+      "network": "Prime Video",
+      "statusName": "STATUS_FINAL",
+      "key": "2:14:MIN@NE"
     },
     "2:14:PIT@JAX": {
       "ref": "401873123",
