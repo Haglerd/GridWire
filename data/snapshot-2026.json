@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-13T08:25:41.138Z",
+  "savedAt": "2026-12-14T00:00:11.403Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -3863,186 +3863,6 @@
       "statusName": "STATUS_FINAL",
       "key": "2:13:DAL@SEA"
     },
-    "2:14:KC@CIN": {
-      "ref": "401873119",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 14,
-      "kickoff": "2026-12-13T18:00:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "CIN",
-        "name": "Cincinnati Bengals"
-      },
-      "away": {
-        "abbr": "KC",
-        "name": "Kansas City Chiefs"
-      },
-      "venue": "Paycor Stadium",
-      "network": "Fox",
-      "statusName": "STATUS_SCHEDULED",
-      "key": "2:14:KC@CIN"
-    },
-    "2:14:ATL@CLE": {
-      "ref": "401873110",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 14,
-      "kickoff": "2026-12-13T18:00:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "CLE",
-        "name": "Cleveland Browns"
-      },
-      "away": {
-        "abbr": "ATL",
-        "name": "Atlanta Falcons"
-      },
-      "venue": "Huntington Bank Field",
-      "network": "CBS",
-      "statusName": "STATUS_SCHEDULED",
-      "key": "2:14:ATL@CLE"
-    },
-    "2:14:TEN@DET": {
-      "ref": "401873117",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 14,
-      "kickoff": "2026-12-13T18:00:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "DET",
-        "name": "Detroit Lions"
-      },
-      "away": {
-        "abbr": "TEN",
-        "name": "Tennessee Titans"
-      },
-      "venue": "Ford Field",
-      "network": "Fox",
-      "statusName": "STATUS_SCHEDULED",
-      "key": "2:14:TEN@DET"
-    },
-    "2:14:CHI@MIA": {
-      "ref": "401873111",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 14,
-      "kickoff": "2026-12-13T18:00:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "MIA",
-        "name": "Miami Dolphins"
-      },
-      "away": {
-        "abbr": "CHI",
-        "name": "Chicago Bears"
-      },
-      "venue": "Hard Rock Stadium",
-      "network": "CBS",
-      "statusName": "STATUS_SCHEDULED",
-      "key": "2:14:CHI@MIA"
-    },
-    "2:14:DEN@NYJ": {
-      "ref": "401873112",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 14,
-      "kickoff": "2026-12-13T18:00:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "NYJ",
-        "name": "New York Jets"
-      },
-      "away": {
-        "abbr": "DEN",
-        "name": "Denver Broncos"
-      },
-      "venue": "MetLife Stadium",
-      "network": "CBS",
-      "statusName": "STATUS_SCHEDULED",
-      "key": "2:14:DEN@NYJ"
-    },
-    "2:14:IND@PHI": {
-      "ref": "401873114",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 14,
-      "kickoff": "2026-12-13T18:00:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "PHI",
-        "name": "Philadelphia Eagles"
-      },
-      "away": {
-        "abbr": "IND",
-        "name": "Indianapolis Colts"
-      },
-      "venue": "Lincoln Financial Field",
-      "network": "Fox",
-      "statusName": "STATUS_SCHEDULED",
-      "key": "2:14:IND@PHI"
-    },
-    "2:14:HOU@WAS": {
-      "ref": "401873113",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 14,
-      "kickoff": "2026-12-13T18:00:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "WAS",
-        "name": "Washington Commanders"
-      },
-      "away": {
-        "abbr": "HOU",
-        "name": "Houston Texans"
-      },
-      "venue": "Northwest Stadium",
-      "network": "CBS",
-      "statusName": "STATUS_SCHEDULED",
-      "key": "2:14:HOU@WAS"
-    },
-    "2:14:NO@CAR": {
-      "ref": "401873115",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 14,
-      "kickoff": "2026-12-13T18:00:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "CAR",
-        "name": "Carolina Panthers"
-      },
-      "away": {
-        "abbr": "NO",
-        "name": "New Orleans Saints"
-      },
-      "venue": "Bank of America Stadium",
-      "network": "CBS",
-      "statusName": "STATUS_SCHEDULED",
-      "key": "2:14:NO@CAR"
-    },
-    "2:14:TB@BAL": {
-      "ref": "401873116",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 14,
-      "kickoff": "2026-12-13T18:00:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "BAL",
-        "name": "Baltimore Ravens"
-      },
-      "away": {
-        "abbr": "TB",
-        "name": "Tampa Bay Buccaneers"
-      },
-      "venue": "M&T Bank Stadium",
-      "network": "Fox",
-      "statusName": "STATUS_SCHEDULED",
-      "key": "2:14:TB@BAL"
-    },
     "2:14:LAC@LV": {
       "ref": "401873118",
       "provider": "espn",
@@ -4060,7 +3880,7 @@
       },
       "venue": "Allegiant Stadium",
       "network": "CBS",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:14:LAC@LV"
     },
     "2:14:LAR@SF": {
@@ -4080,7 +3900,7 @@
       },
       "venue": "Levi's Stadium",
       "network": "Fox",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:14:LAR@SF"
     },
     "2:14:NYG@SEA": {
@@ -4100,8 +3920,188 @@
       },
       "venue": "Lumen Field",
       "network": "Fox",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:14:NYG@SEA"
+    },
+    "2:14:KC@CIN": {
+      "ref": "401873119",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 14,
+      "kickoff": "2026-12-13T18:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "CIN",
+        "name": "Cincinnati Bengals"
+      },
+      "away": {
+        "abbr": "KC",
+        "name": "Kansas City Chiefs"
+      },
+      "venue": "Paycor Stadium",
+      "network": "Fox",
+      "statusName": "STATUS_FINAL",
+      "key": "2:14:KC@CIN"
+    },
+    "2:14:ATL@CLE": {
+      "ref": "401873110",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 14,
+      "kickoff": "2026-12-13T18:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "CLE",
+        "name": "Cleveland Browns"
+      },
+      "away": {
+        "abbr": "ATL",
+        "name": "Atlanta Falcons"
+      },
+      "venue": "Huntington Bank Field",
+      "network": "CBS",
+      "statusName": "STATUS_FINAL",
+      "key": "2:14:ATL@CLE"
+    },
+    "2:14:TEN@DET": {
+      "ref": "401873117",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 14,
+      "kickoff": "2026-12-13T18:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "DET",
+        "name": "Detroit Lions"
+      },
+      "away": {
+        "abbr": "TEN",
+        "name": "Tennessee Titans"
+      },
+      "venue": "Ford Field",
+      "network": "Fox",
+      "statusName": "STATUS_FINAL",
+      "key": "2:14:TEN@DET"
+    },
+    "2:14:CHI@MIA": {
+      "ref": "401873111",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 14,
+      "kickoff": "2026-12-13T18:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "MIA",
+        "name": "Miami Dolphins"
+      },
+      "away": {
+        "abbr": "CHI",
+        "name": "Chicago Bears"
+      },
+      "venue": "Hard Rock Stadium",
+      "network": "CBS",
+      "statusName": "STATUS_FINAL",
+      "key": "2:14:CHI@MIA"
+    },
+    "2:14:DEN@NYJ": {
+      "ref": "401873112",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 14,
+      "kickoff": "2026-12-13T18:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "NYJ",
+        "name": "New York Jets"
+      },
+      "away": {
+        "abbr": "DEN",
+        "name": "Denver Broncos"
+      },
+      "venue": "MetLife Stadium",
+      "network": "CBS",
+      "statusName": "STATUS_FINAL",
+      "key": "2:14:DEN@NYJ"
+    },
+    "2:14:IND@PHI": {
+      "ref": "401873114",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 14,
+      "kickoff": "2026-12-13T18:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "PHI",
+        "name": "Philadelphia Eagles"
+      },
+      "away": {
+        "abbr": "IND",
+        "name": "Indianapolis Colts"
+      },
+      "venue": "Lincoln Financial Field",
+      "network": "Fox",
+      "statusName": "STATUS_FINAL",
+      "key": "2:14:IND@PHI"
+    },
+    "2:14:HOU@WAS": {
+      "ref": "401873113",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 14,
+      "kickoff": "2026-12-13T18:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "WAS",
+        "name": "Washington Commanders"
+      },
+      "away": {
+        "abbr": "HOU",
+        "name": "Houston Texans"
+      },
+      "venue": "Northwest Stadium",
+      "network": "CBS",
+      "statusName": "STATUS_FINAL",
+      "key": "2:14:HOU@WAS"
+    },
+    "2:14:NO@CAR": {
+      "ref": "401873115",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 14,
+      "kickoff": "2026-12-13T18:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "CAR",
+        "name": "Carolina Panthers"
+      },
+      "away": {
+        "abbr": "NO",
+        "name": "New Orleans Saints"
+      },
+      "venue": "Bank of America Stadium",
+      "network": "CBS",
+      "statusName": "STATUS_FINAL",
+      "key": "2:14:NO@CAR"
+    },
+    "2:14:TB@BAL": {
+      "ref": "401873116",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 14,
+      "kickoff": "2026-12-13T18:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "BAL",
+        "name": "Baltimore Ravens"
+      },
+      "away": {
+        "abbr": "TB",
+        "name": "Tampa Bay Buccaneers"
+      },
+      "venue": "M&T Bank Stadium",
+      "network": "Fox",
+      "statusName": "STATUS_FINAL",
+      "key": "2:14:TB@BAL"
     },
     "2:14:BUF@GB": {
       "ref": "401873122",
