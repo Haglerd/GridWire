@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-14T13:50:47.342Z",
+  "savedAt": "2026-12-15T11:11:57.983Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -3863,26 +3863,6 @@
       "statusName": "STATUS_FINAL",
       "key": "2:13:DAL@SEA"
     },
-    "2:14:PIT@JAX": {
-      "ref": "401873123",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 14,
-      "kickoff": "2026-12-15T01:15:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "JAX",
-        "name": "Jacksonville Jaguars"
-      },
-      "away": {
-        "abbr": "PIT",
-        "name": "Pittsburgh Steelers"
-      },
-      "venue": "EverBank Stadium",
-      "network": "ESPN",
-      "statusName": "STATUS_SCHEDULED",
-      "key": "2:14:PIT@JAX"
-    },
     "2:14:MIN@NE": {
       "ref": "401873109",
       "provider": "espn",
@@ -4162,6 +4142,26 @@
       "network": "NBC",
       "statusName": "STATUS_FINAL",
       "key": "2:14:BUF@GB"
+    },
+    "2:14:PIT@JAX": {
+      "ref": "401873123",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 14,
+      "kickoff": "2026-12-15T01:15:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "JAX",
+        "name": "Jacksonville Jaguars"
+      },
+      "away": {
+        "abbr": "PIT",
+        "name": "Pittsburgh Steelers"
+      },
+      "venue": "EverBank Stadium",
+      "network": "ESPN",
+      "statusName": "STATUS_FINAL",
+      "key": "2:14:PIT@JAX"
     },
     "2:15:SF@LAC": {
       "ref": "401873124",
@@ -4563,33 +4563,13 @@
       "statusName": "STATUS_SCHEDULED",
       "key": "2:16:LAR@SEA"
     },
-    "2:16:TB@ATL": {
-      "ref": "401873146",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 16,
-      "kickoff": "2026-12-27T05:00:00.000Z",
-      "timeTBD": true,
-      "home": {
-        "abbr": "ATL",
-        "name": "Atlanta Falcons"
-      },
-      "away": {
-        "abbr": "TB",
-        "name": "Tampa Bay Buccaneers"
-      },
-      "venue": "Mercedes-Benz Stadium",
-      "network": "",
-      "statusName": "STATUS_SCHEDULED",
-      "key": "2:16:TB@ATL"
-    },
     "2:16:CIN@IND": {
       "ref": "401873145",
       "provider": "espn",
       "seasonType": 2,
       "week": 16,
-      "kickoff": "2026-12-27T05:00:00.000Z",
-      "timeTBD": true,
+      "kickoff": "2026-12-26T21:30:00.000Z",
+      "timeTBD": false,
       "home": {
         "abbr": "IND",
         "name": "Indianapolis Colts"
@@ -4599,7 +4579,7 @@
         "name": "Cincinnati Bengals"
       },
       "venue": "Lucas Oil Stadium",
-      "network": "",
+      "network": "NFL Net",
       "statusName": "STATUS_SCHEDULED",
       "key": "2:16:CIN@IND"
     },
@@ -4608,8 +4588,8 @@
       "provider": "espn",
       "seasonType": 2,
       "week": 16,
-      "kickoff": "2026-12-27T05:00:00.000Z",
-      "timeTBD": true,
+      "kickoff": "2026-12-27T01:00:00.000Z",
+      "timeTBD": false,
       "home": {
         "abbr": "MIN",
         "name": "Minnesota Vikings"
@@ -4619,29 +4599,29 @@
         "name": "Washington Commanders"
       },
       "venue": "U.S. Bank Stadium",
-      "network": "",
+      "network": "NFL Net",
       "statusName": "STATUS_SCHEDULED",
       "key": "2:16:WAS@MIN"
     },
-    "2:16:CAR@PIT": {
-      "ref": "401873144",
+    "2:16:TB@ATL": {
+      "ref": "401873146",
       "provider": "espn",
       "seasonType": 2,
       "week": 16,
-      "kickoff": "2026-12-27T05:00:00.000Z",
-      "timeTBD": true,
+      "kickoff": "2026-12-27T18:00:00.000Z",
+      "timeTBD": false,
       "home": {
-        "abbr": "PIT",
-        "name": "Pittsburgh Steelers"
+        "abbr": "ATL",
+        "name": "Atlanta Falcons"
       },
       "away": {
-        "abbr": "CAR",
-        "name": "Carolina Panthers"
+        "abbr": "TB",
+        "name": "Tampa Bay Buccaneers"
       },
-      "venue": "Acrisure Stadium",
-      "network": "",
+      "venue": "Mercedes-Benz Stadium",
+      "network": "CBS",
       "statusName": "STATUS_SCHEDULED",
-      "key": "2:16:CAR@PIT"
+      "key": "2:16:TB@ATL"
     },
     "2:16:LAC@MIA": {
       "ref": "401873150",
@@ -4702,6 +4682,26 @@
       "network": "CBS",
       "statusName": "STATUS_SCHEDULED",
       "key": "2:16:NE@NYJ"
+    },
+    "2:16:CAR@PIT": {
+      "ref": "401873144",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 16,
+      "kickoff": "2026-12-27T18:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "PIT",
+        "name": "Pittsburgh Steelers"
+      },
+      "away": {
+        "abbr": "CAR",
+        "name": "Carolina Panthers"
+      },
+      "venue": "Acrisure Stadium",
+      "network": "Fox",
+      "statusName": "STATUS_SCHEDULED",
+      "key": "2:16:CAR@PIT"
     },
     "2:16:CLE@BAL": {
       "ref": "401873149",
