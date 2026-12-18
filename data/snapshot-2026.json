@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-18T00:22:11.121Z",
+  "savedAt": "2026-12-18T05:45:14.993Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -4180,7 +4180,7 @@
       },
       "venue": "SoFi Stadium",
       "network": "Prime Video",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_FINAL",
       "key": "2:15:SF@LAC"
     },
     "2:15:SEA@PHI": {
