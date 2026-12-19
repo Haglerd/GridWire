@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-19T20:28:22.733Z",
+  "savedAt": "2026-12-19T23:21:53.525Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -4180,7 +4180,7 @@
       },
       "venue": "Lincoln Financial Field",
       "network": "Fox",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_HALFTIME",
       "key": "2:15:SEA@PHI"
     },
     "2:15:CHI@BUF": {
