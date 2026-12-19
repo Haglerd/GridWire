@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-19T01:01:33.939Z",
+  "savedAt": "2026-12-19T06:45:16.953Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -4163,26 +4163,6 @@
       "statusName": "STATUS_FINAL",
       "key": "2:14:PIT@JAX"
     },
-    "2:15:SF@LAC": {
-      "ref": "401873124",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 15,
-      "kickoff": "2026-12-18T01:15:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "LAC",
-        "name": "Los Angeles Chargers"
-      },
-      "away": {
-        "abbr": "SF",
-        "name": "San Francisco 49ers"
-      },
-      "venue": "SoFi Stadium",
-      "network": "Prime Video",
-      "statusName": "STATUS_FINAL",
-      "key": "2:15:SF@LAC"
-    },
     "2:15:SEA@PHI": {
       "ref": "401873125",
       "provider": "espn",
@@ -4222,6 +4202,26 @@
       "network": "CBS",
       "statusName": "STATUS_SCHEDULED",
       "key": "2:15:CHI@BUF"
+    },
+    "2:15:SF@LAC": {
+      "ref": "401873124",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 15,
+      "kickoff": "2026-12-18T01:15:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "LAC",
+        "name": "Los Angeles Chargers"
+      },
+      "away": {
+        "abbr": "SF",
+        "name": "San Francisco 49ers"
+      },
+      "venue": "SoFi Stadium",
+      "network": "Prime Video",
+      "statusName": "STATUS_FINAL",
+      "key": "2:15:SF@LAC"
     },
     "2:15:MIA@GB": {
       "ref": "401873133",
