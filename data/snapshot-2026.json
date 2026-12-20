@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-20T19:27:59.860Z",
+  "savedAt": "2026-12-20T22:41:41.234Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -4163,166 +4163,6 @@
       "statusName": "STATUS_FINAL",
       "key": "2:14:PIT@JAX"
     },
-    "2:15:MIA@GB": {
-      "ref": "401873133",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 15,
-      "kickoff": "2026-12-20T18:00:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "GB",
-        "name": "Green Bay Packers"
-      },
-      "away": {
-        "abbr": "MIA",
-        "name": "Miami Dolphins"
-      },
-      "venue": "Lambeau Field",
-      "network": "Fox",
-      "statusName": "STATUS_HALFTIME",
-      "key": "2:15:MIA@GB"
-    },
-    "2:15:IND@TEN": {
-      "ref": "401873131",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 15,
-      "kickoff": "2026-12-20T18:00:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "TEN",
-        "name": "Tennessee Titans"
-      },
-      "away": {
-        "abbr": "IND",
-        "name": "Indianapolis Colts"
-      },
-      "venue": "Nissan Stadium",
-      "network": "CBS",
-      "statusName": "STATUS_IN_PROGRESS",
-      "key": "2:15:IND@TEN"
-    },
-    "2:15:CLE@NYG": {
-      "ref": "401873130",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 15,
-      "kickoff": "2026-12-20T18:00:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "NYG",
-        "name": "New York Giants"
-      },
-      "away": {
-        "abbr": "CLE",
-        "name": "Cleveland Browns"
-      },
-      "venue": "MetLife Stadium",
-      "network": "CBS",
-      "statusName": "STATUS_IN_PROGRESS",
-      "key": "2:15:CLE@NYG"
-    },
-    "2:15:BAL@PIT": {
-      "ref": "401873128",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 15,
-      "kickoff": "2026-12-20T18:00:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "PIT",
-        "name": "Pittsburgh Steelers"
-      },
-      "away": {
-        "abbr": "BAL",
-        "name": "Baltimore Ravens"
-      },
-      "venue": "Acrisure Stadium",
-      "network": "CBS",
-      "statusName": "STATUS_IN_PROGRESS",
-      "key": "2:15:BAL@PIT"
-    },
-    "2:15:NO@TB": {
-      "ref": "401873134",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 15,
-      "kickoff": "2026-12-20T18:00:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "TB",
-        "name": "Tampa Bay Buccaneers"
-      },
-      "away": {
-        "abbr": "NO",
-        "name": "New Orleans Saints"
-      },
-      "venue": "Raymond James Stadium",
-      "network": "Fox",
-      "statusName": "STATUS_HALFTIME",
-      "key": "2:15:NO@TB"
-    },
-    "2:15:ATL@WAS": {
-      "ref": "401873127",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 15,
-      "kickoff": "2026-12-20T18:00:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "WAS",
-        "name": "Washington Commanders"
-      },
-      "away": {
-        "abbr": "ATL",
-        "name": "Atlanta Falcons"
-      },
-      "venue": "Northwest Stadium",
-      "network": "Fox",
-      "statusName": "STATUS_HALFTIME",
-      "key": "2:15:ATL@WAS"
-    },
-    "2:15:CIN@CAR": {
-      "ref": "401873129",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 15,
-      "kickoff": "2026-12-20T18:00:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "CAR",
-        "name": "Carolina Panthers"
-      },
-      "away": {
-        "abbr": "CIN",
-        "name": "Cincinnati Bengals"
-      },
-      "venue": "Bank of America Stadium",
-      "network": "Fox",
-      "statusName": "STATUS_IN_PROGRESS",
-      "key": "2:15:CIN@CAR"
-    },
-    "2:15:JAX@HOU": {
-      "ref": "401873132",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 15,
-      "kickoff": "2026-12-20T18:00:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "HOU",
-        "name": "Houston Texans"
-      },
-      "away": {
-        "abbr": "JAX",
-        "name": "Jacksonville Jaguars"
-      },
-      "venue": "Reliant Stadium",
-      "network": "CBS",
-      "statusName": "STATUS_IN_PROGRESS",
-      "key": "2:15:JAX@HOU"
-    },
     "2:15:NYJ@ARI": {
       "ref": "401873135",
       "provider": "espn",
@@ -4340,7 +4180,7 @@
       },
       "venue": "State Farm Stadium",
       "network": "Fox",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_HALFTIME",
       "key": "2:15:NYJ@ARI"
     },
     "2:15:DEN@LV": {
@@ -4360,7 +4200,7 @@
       },
       "venue": "Allegiant Stadium",
       "network": "CBS",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:15:DEN@LV"
     },
     "2:15:DAL@LAR": {
@@ -4380,8 +4220,168 @@
       },
       "venue": "SoFi Stadium",
       "network": "CBS",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:15:DAL@LAR"
+    },
+    "2:15:MIA@GB": {
+      "ref": "401873133",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 15,
+      "kickoff": "2026-12-20T18:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "GB",
+        "name": "Green Bay Packers"
+      },
+      "away": {
+        "abbr": "MIA",
+        "name": "Miami Dolphins"
+      },
+      "venue": "Lambeau Field",
+      "network": "Fox",
+      "statusName": "STATUS_FINAL",
+      "key": "2:15:MIA@GB"
+    },
+    "2:15:IND@TEN": {
+      "ref": "401873131",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 15,
+      "kickoff": "2026-12-20T18:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "TEN",
+        "name": "Tennessee Titans"
+      },
+      "away": {
+        "abbr": "IND",
+        "name": "Indianapolis Colts"
+      },
+      "venue": "Nissan Stadium",
+      "network": "CBS",
+      "statusName": "STATUS_FINAL",
+      "key": "2:15:IND@TEN"
+    },
+    "2:15:CLE@NYG": {
+      "ref": "401873130",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 15,
+      "kickoff": "2026-12-20T18:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "NYG",
+        "name": "New York Giants"
+      },
+      "away": {
+        "abbr": "CLE",
+        "name": "Cleveland Browns"
+      },
+      "venue": "MetLife Stadium",
+      "network": "CBS",
+      "statusName": "STATUS_FINAL",
+      "key": "2:15:CLE@NYG"
+    },
+    "2:15:BAL@PIT": {
+      "ref": "401873128",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 15,
+      "kickoff": "2026-12-20T18:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "PIT",
+        "name": "Pittsburgh Steelers"
+      },
+      "away": {
+        "abbr": "BAL",
+        "name": "Baltimore Ravens"
+      },
+      "venue": "Acrisure Stadium",
+      "network": "CBS",
+      "statusName": "STATUS_FINAL",
+      "key": "2:15:BAL@PIT"
+    },
+    "2:15:NO@TB": {
+      "ref": "401873134",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 15,
+      "kickoff": "2026-12-20T18:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "TB",
+        "name": "Tampa Bay Buccaneers"
+      },
+      "away": {
+        "abbr": "NO",
+        "name": "New Orleans Saints"
+      },
+      "venue": "Raymond James Stadium",
+      "network": "Fox",
+      "statusName": "STATUS_FINAL",
+      "key": "2:15:NO@TB"
+    },
+    "2:15:ATL@WAS": {
+      "ref": "401873127",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 15,
+      "kickoff": "2026-12-20T18:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "WAS",
+        "name": "Washington Commanders"
+      },
+      "away": {
+        "abbr": "ATL",
+        "name": "Atlanta Falcons"
+      },
+      "venue": "Northwest Stadium",
+      "network": "Fox",
+      "statusName": "STATUS_FINAL",
+      "key": "2:15:ATL@WAS"
+    },
+    "2:15:CIN@CAR": {
+      "ref": "401873129",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 15,
+      "kickoff": "2026-12-20T18:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "CAR",
+        "name": "Carolina Panthers"
+      },
+      "away": {
+        "abbr": "CIN",
+        "name": "Cincinnati Bengals"
+      },
+      "venue": "Bank of America Stadium",
+      "network": "Fox",
+      "statusName": "STATUS_FINAL",
+      "key": "2:15:CIN@CAR"
+    },
+    "2:15:JAX@HOU": {
+      "ref": "401873132",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 15,
+      "kickoff": "2026-12-20T18:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "HOU",
+        "name": "Houston Texans"
+      },
+      "away": {
+        "abbr": "JAX",
+        "name": "Jacksonville Jaguars"
+      },
+      "venue": "Reliant Stadium",
+      "network": "CBS",
+      "statusName": "STATUS_FINAL",
+      "key": "2:15:JAX@HOU"
     },
     "2:15:DET@MIN": {
       "ref": "401873138",
