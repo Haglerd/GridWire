@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-20T15:03:59.914Z",
+  "savedAt": "2026-12-20T19:27:59.860Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -4180,7 +4180,7 @@
       },
       "venue": "Lambeau Field",
       "network": "Fox",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_HALFTIME",
       "key": "2:15:MIA@GB"
     },
     "2:15:IND@TEN": {
@@ -4200,7 +4200,7 @@
       },
       "venue": "Nissan Stadium",
       "network": "CBS",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:15:IND@TEN"
     },
     "2:15:CLE@NYG": {
@@ -4220,7 +4220,7 @@
       },
       "venue": "MetLife Stadium",
       "network": "CBS",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:15:CLE@NYG"
     },
     "2:15:BAL@PIT": {
@@ -4240,7 +4240,7 @@
       },
       "venue": "Acrisure Stadium",
       "network": "CBS",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:15:BAL@PIT"
     },
     "2:15:NO@TB": {
@@ -4260,7 +4260,7 @@
       },
       "venue": "Raymond James Stadium",
       "network": "Fox",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_HALFTIME",
       "key": "2:15:NO@TB"
     },
     "2:15:ATL@WAS": {
@@ -4280,7 +4280,7 @@
       },
       "venue": "Northwest Stadium",
       "network": "Fox",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_HALFTIME",
       "key": "2:15:ATL@WAS"
     },
     "2:15:CIN@CAR": {
@@ -4300,7 +4300,7 @@
       },
       "venue": "Bank of America Stadium",
       "network": "Fox",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:15:CIN@CAR"
     },
     "2:15:JAX@HOU": {
@@ -4320,7 +4320,7 @@
       },
       "venue": "Reliant Stadium",
       "network": "CBS",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:15:JAX@HOU"
     },
     "2:15:NYJ@ARI": {
