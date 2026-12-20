@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-19T23:21:53.525Z",
+  "savedAt": "2026-12-20T02:08:39.285Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -4163,26 +4163,6 @@
       "statusName": "STATUS_FINAL",
       "key": "2:14:PIT@JAX"
     },
-    "2:15:SEA@PHI": {
-      "ref": "401873125",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 15,
-      "kickoff": "2026-12-19T22:00:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "PHI",
-        "name": "Philadelphia Eagles"
-      },
-      "away": {
-        "abbr": "SEA",
-        "name": "Seattle Seahawks"
-      },
-      "venue": "Lincoln Financial Field",
-      "network": "Fox",
-      "statusName": "STATUS_HALFTIME",
-      "key": "2:15:SEA@PHI"
-    },
     "2:15:CHI@BUF": {
       "ref": "401873126",
       "provider": "espn",
@@ -4200,8 +4180,28 @@
       },
       "venue": "Highmark Stadium",
       "network": "CBS",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:15:CHI@BUF"
+    },
+    "2:15:SEA@PHI": {
+      "ref": "401873125",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 15,
+      "kickoff": "2026-12-19T22:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "PHI",
+        "name": "Philadelphia Eagles"
+      },
+      "away": {
+        "abbr": "SEA",
+        "name": "Seattle Seahawks"
+      },
+      "venue": "Lincoln Financial Field",
+      "network": "Fox",
+      "statusName": "STATUS_FINAL",
+      "key": "2:15:SEA@PHI"
     },
     "2:15:SF@LAC": {
       "ref": "401873124",
