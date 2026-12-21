@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-21T01:50:59.679Z",
+  "savedAt": "2026-12-21T08:27:49.446Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -4163,25 +4163,85 @@
       "statusName": "STATUS_FINAL",
       "key": "2:14:PIT@JAX"
     },
-    "2:15:DET@MIN": {
-      "ref": "401873138",
+    "2:15:NE@KC": {
+      "ref": "401873139",
       "provider": "espn",
       "seasonType": 2,
       "week": 15,
-      "kickoff": "2026-12-21T01:20:00.000Z",
+      "kickoff": "2026-12-22T01:15:00.000Z",
       "timeTBD": false,
       "home": {
-        "abbr": "MIN",
-        "name": "Minnesota Vikings"
+        "abbr": "KC",
+        "name": "Kansas City Chiefs"
       },
       "away": {
-        "abbr": "DET",
-        "name": "Detroit Lions"
+        "abbr": "NE",
+        "name": "New England Patriots"
       },
-      "venue": "U.S. Bank Stadium",
-      "network": "NBC",
-      "statusName": "STATUS_IN_PROGRESS",
-      "key": "2:15:DET@MIN"
+      "venue": "Arrowhead Stadium",
+      "network": "ESPN",
+      "statusName": "STATUS_SCHEDULED",
+      "key": "2:15:NE@KC"
+    },
+    "2:15:SF@LAC": {
+      "ref": "401873124",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 15,
+      "kickoff": "2026-12-18T01:15:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "LAC",
+        "name": "Los Angeles Chargers"
+      },
+      "away": {
+        "abbr": "SF",
+        "name": "San Francisco 49ers"
+      },
+      "venue": "SoFi Stadium",
+      "network": "Prime Video",
+      "statusName": "STATUS_FINAL",
+      "key": "2:15:SF@LAC"
+    },
+    "2:15:SEA@PHI": {
+      "ref": "401873125",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 15,
+      "kickoff": "2026-12-19T22:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "PHI",
+        "name": "Philadelphia Eagles"
+      },
+      "away": {
+        "abbr": "SEA",
+        "name": "Seattle Seahawks"
+      },
+      "venue": "Lincoln Financial Field",
+      "network": "Fox",
+      "statusName": "STATUS_FINAL",
+      "key": "2:15:SEA@PHI"
+    },
+    "2:15:CHI@BUF": {
+      "ref": "401873126",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 15,
+      "kickoff": "2026-12-20T01:20:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "BUF",
+        "name": "Buffalo Bills"
+      },
+      "away": {
+        "abbr": "CHI",
+        "name": "Chicago Bears"
+      },
+      "venue": "Highmark Stadium",
+      "network": "CBS",
+      "statusName": "STATUS_FINAL",
+      "key": "2:15:CHI@BUF"
     },
     "2:15:MIA@GB": {
       "ref": "401873133",
@@ -4403,85 +4463,25 @@
       "statusName": "STATUS_FINAL",
       "key": "2:15:DAL@LAR"
     },
-    "2:15:SF@LAC": {
-      "ref": "401873124",
+    "2:15:DET@MIN": {
+      "ref": "401873138",
       "provider": "espn",
       "seasonType": 2,
       "week": 15,
-      "kickoff": "2026-12-18T01:15:00.000Z",
+      "kickoff": "2026-12-21T01:20:00.000Z",
       "timeTBD": false,
       "home": {
-        "abbr": "LAC",
-        "name": "Los Angeles Chargers"
+        "abbr": "MIN",
+        "name": "Minnesota Vikings"
       },
       "away": {
-        "abbr": "SF",
-        "name": "San Francisco 49ers"
+        "abbr": "DET",
+        "name": "Detroit Lions"
       },
-      "venue": "SoFi Stadium",
-      "network": "Prime Video",
+      "venue": "U.S. Bank Stadium",
+      "network": "NBC",
       "statusName": "STATUS_FINAL",
-      "key": "2:15:SF@LAC"
-    },
-    "2:15:SEA@PHI": {
-      "ref": "401873125",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 15,
-      "kickoff": "2026-12-19T22:00:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "PHI",
-        "name": "Philadelphia Eagles"
-      },
-      "away": {
-        "abbr": "SEA",
-        "name": "Seattle Seahawks"
-      },
-      "venue": "Lincoln Financial Field",
-      "network": "Fox",
-      "statusName": "STATUS_FINAL",
-      "key": "2:15:SEA@PHI"
-    },
-    "2:15:CHI@BUF": {
-      "ref": "401873126",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 15,
-      "kickoff": "2026-12-20T01:20:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "BUF",
-        "name": "Buffalo Bills"
-      },
-      "away": {
-        "abbr": "CHI",
-        "name": "Chicago Bears"
-      },
-      "venue": "Highmark Stadium",
-      "network": "CBS",
-      "statusName": "STATUS_FINAL",
-      "key": "2:15:CHI@BUF"
-    },
-    "2:15:NE@KC": {
-      "ref": "401873139",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 15,
-      "kickoff": "2026-12-22T01:15:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "KC",
-        "name": "Kansas City Chiefs"
-      },
-      "away": {
-        "abbr": "NE",
-        "name": "New England Patriots"
-      },
-      "venue": "Arrowhead Stadium",
-      "network": "ESPN",
-      "statusName": "STATUS_SCHEDULED",
-      "key": "2:15:NE@KC"
+      "key": "2:15:DET@MIN"
     },
     "2:16:HOU@PHI": {
       "ref": "401873140",
