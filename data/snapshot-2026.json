@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-20T22:41:41.234Z",
+  "savedAt": "2026-12-21T01:50:59.679Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -4163,65 +4163,25 @@
       "statusName": "STATUS_FINAL",
       "key": "2:14:PIT@JAX"
     },
-    "2:15:NYJ@ARI": {
-      "ref": "401873135",
+    "2:15:DET@MIN": {
+      "ref": "401873138",
       "provider": "espn",
       "seasonType": 2,
       "week": 15,
-      "kickoff": "2026-12-20T21:05:00.000Z",
+      "kickoff": "2026-12-21T01:20:00.000Z",
       "timeTBD": false,
       "home": {
-        "abbr": "ARI",
-        "name": "Arizona Cardinals"
+        "abbr": "MIN",
+        "name": "Minnesota Vikings"
       },
       "away": {
-        "abbr": "NYJ",
-        "name": "New York Jets"
+        "abbr": "DET",
+        "name": "Detroit Lions"
       },
-      "venue": "State Farm Stadium",
-      "network": "Fox",
-      "statusName": "STATUS_HALFTIME",
-      "key": "2:15:NYJ@ARI"
-    },
-    "2:15:DEN@LV": {
-      "ref": "401873137",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 15,
-      "kickoff": "2026-12-20T21:25:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "LV",
-        "name": "Las Vegas Raiders"
-      },
-      "away": {
-        "abbr": "DEN",
-        "name": "Denver Broncos"
-      },
-      "venue": "Allegiant Stadium",
-      "network": "CBS",
+      "venue": "U.S. Bank Stadium",
+      "network": "NBC",
       "statusName": "STATUS_IN_PROGRESS",
-      "key": "2:15:DEN@LV"
-    },
-    "2:15:DAL@LAR": {
-      "ref": "401873136",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 15,
-      "kickoff": "2026-12-20T21:25:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "LAR",
-        "name": "Los Angeles Rams"
-      },
-      "away": {
-        "abbr": "DAL",
-        "name": "Dallas Cowboys"
-      },
-      "venue": "SoFi Stadium",
-      "network": "CBS",
-      "statusName": "STATUS_IN_PROGRESS",
-      "key": "2:15:DAL@LAR"
+      "key": "2:15:DET@MIN"
     },
     "2:15:MIA@GB": {
       "ref": "401873133",
@@ -4383,25 +4343,65 @@
       "statusName": "STATUS_FINAL",
       "key": "2:15:JAX@HOU"
     },
-    "2:15:DET@MIN": {
-      "ref": "401873138",
+    "2:15:NYJ@ARI": {
+      "ref": "401873135",
       "provider": "espn",
       "seasonType": 2,
       "week": 15,
-      "kickoff": "2026-12-21T01:20:00.000Z",
+      "kickoff": "2026-12-20T21:05:00.000Z",
       "timeTBD": false,
       "home": {
-        "abbr": "MIN",
-        "name": "Minnesota Vikings"
+        "abbr": "ARI",
+        "name": "Arizona Cardinals"
       },
       "away": {
-        "abbr": "DET",
-        "name": "Detroit Lions"
+        "abbr": "NYJ",
+        "name": "New York Jets"
       },
-      "venue": "U.S. Bank Stadium",
-      "network": "NBC",
-      "statusName": "STATUS_SCHEDULED",
-      "key": "2:15:DET@MIN"
+      "venue": "State Farm Stadium",
+      "network": "Fox",
+      "statusName": "STATUS_FINAL",
+      "key": "2:15:NYJ@ARI"
+    },
+    "2:15:DEN@LV": {
+      "ref": "401873137",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 15,
+      "kickoff": "2026-12-20T21:25:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "LV",
+        "name": "Las Vegas Raiders"
+      },
+      "away": {
+        "abbr": "DEN",
+        "name": "Denver Broncos"
+      },
+      "venue": "Allegiant Stadium",
+      "network": "CBS",
+      "statusName": "STATUS_FINAL",
+      "key": "2:15:DEN@LV"
+    },
+    "2:15:DAL@LAR": {
+      "ref": "401873136",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 15,
+      "kickoff": "2026-12-20T21:25:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "LAR",
+        "name": "Los Angeles Rams"
+      },
+      "away": {
+        "abbr": "DAL",
+        "name": "Dallas Cowboys"
+      },
+      "venue": "SoFi Stadium",
+      "network": "CBS",
+      "statusName": "STATUS_FINAL",
+      "key": "2:15:DAL@LAR"
     },
     "2:15:SF@LAC": {
       "ref": "401873124",
