@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-22T15:14:10.852Z",
+  "savedAt": "2026-12-22T20:58:44.463Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -4823,73 +4823,13 @@
       "statusName": "STATUS_SCHEDULED",
       "key": "2:17:BAL@CIN"
     },
-    "2:17:DEN@NE": {
-      "ref": "401873157",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 17,
-      "kickoff": "2027-01-03T05:00:00.000Z",
-      "timeTBD": true,
-      "home": {
-        "abbr": "NE",
-        "name": "New England Patriots"
-      },
-      "away": {
-        "abbr": "DEN",
-        "name": "Denver Broncos"
-      },
-      "venue": "Gillette Stadium",
-      "network": "",
-      "statusName": "STATUS_SCHEDULED",
-      "key": "2:17:DEN@NE"
-    },
-    "2:17:KC@LAC": {
-      "ref": "401873158",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 17,
-      "kickoff": "2027-01-03T05:00:00.000Z",
-      "timeTBD": true,
-      "home": {
-        "abbr": "LAC",
-        "name": "Los Angeles Chargers"
-      },
-      "away": {
-        "abbr": "KC",
-        "name": "Kansas City Chiefs"
-      },
-      "venue": "SoFi Stadium",
-      "network": "",
-      "statusName": "STATUS_SCHEDULED",
-      "key": "2:17:KC@LAC"
-    },
-    "2:17:LAR@TB": {
-      "ref": "401873159",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 17,
-      "kickoff": "2027-01-03T05:00:00.000Z",
-      "timeTBD": true,
-      "home": {
-        "abbr": "TB",
-        "name": "Tampa Bay Buccaneers"
-      },
-      "away": {
-        "abbr": "LAR",
-        "name": "Los Angeles Rams"
-      },
-      "venue": "Raymond James Stadium",
-      "network": "",
-      "statusName": "STATUS_SCHEDULED",
-      "key": "2:17:LAR@TB"
-    },
     "2:17:WAS@JAX": {
       "ref": "401873160",
       "provider": "espn",
       "seasonType": 2,
       "week": 17,
-      "kickoff": "2027-01-03T05:00:00.000Z",
-      "timeTBD": true,
+      "kickoff": "2027-01-02T21:30:00.000Z",
+      "timeTBD": false,
       "home": {
         "abbr": "JAX",
         "name": "Jacksonville Jaguars"
@@ -4899,9 +4839,29 @@
         "name": "Washington Commanders"
       },
       "venue": "EverBank Stadium",
-      "network": "",
+      "network": "NBC",
       "statusName": "STATUS_SCHEDULED",
       "key": "2:17:WAS@JAX"
+    },
+    "2:17:KC@LAC": {
+      "ref": "401873158",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 17,
+      "kickoff": "2027-01-03T01:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "LAC",
+        "name": "Los Angeles Chargers"
+      },
+      "away": {
+        "abbr": "KC",
+        "name": "Kansas City Chiefs"
+      },
+      "venue": "SoFi Stadium",
+      "network": "Peacock",
+      "statusName": "STATUS_SCHEDULED",
+      "key": "2:17:KC@LAC"
     },
     "2:17:NO@ATL": {
       "ref": "401873164",
@@ -5023,6 +4983,26 @@
       "statusName": "STATUS_SCHEDULED",
       "key": "2:17:MIN@NYJ"
     },
+    "2:17:LAR@TB": {
+      "ref": "401873159",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 17,
+      "kickoff": "2027-01-03T18:00:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "TB",
+        "name": "Tampa Bay Buccaneers"
+      },
+      "away": {
+        "abbr": "LAR",
+        "name": "Los Angeles Rams"
+      },
+      "venue": "Raymond James Stadium",
+      "network": "Fox",
+      "statusName": "STATUS_SCHEDULED",
+      "key": "2:17:LAR@TB"
+    },
     "2:17:SEA@CAR": {
       "ref": "401873167",
       "provider": "espn",
@@ -5039,7 +5019,7 @@
         "name": "Seattle Seahawks"
       },
       "venue": "Bank of America Stadium",
-      "network": "Fox",
+      "network": "CBS",
       "statusName": "STATUS_SCHEDULED",
       "key": "2:17:SEA@CAR"
     },
@@ -5088,7 +5068,7 @@
       "provider": "espn",
       "seasonType": 2,
       "week": 17,
-      "kickoff": "2027-01-04T01:20:00.000Z",
+      "kickoff": "2027-01-03T21:25:00.000Z",
       "timeTBD": false,
       "home": {
         "abbr": "SF",
@@ -5099,9 +5079,29 @@
         "name": "Philadelphia Eagles"
       },
       "venue": "Levi's Stadium",
-      "network": "NBC",
+      "network": "Fox",
       "statusName": "STATUS_SCHEDULED",
       "key": "2:17:PHI@SF"
+    },
+    "2:17:DEN@NE": {
+      "ref": "401873157",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 17,
+      "kickoff": "2027-01-04T01:20:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "NE",
+        "name": "New England Patriots"
+      },
+      "away": {
+        "abbr": "DEN",
+        "name": "Denver Broncos"
+      },
+      "venue": "Gillette Stadium",
+      "network": "NBC",
+      "statusName": "STATUS_SCHEDULED",
+      "key": "2:17:DEN@NE"
     },
     "2:17:HOU@GB": {
       "ref": "401873171",
