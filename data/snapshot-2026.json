@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-25T16:16:09.621Z",
+  "savedAt": "2026-12-25T21:26:32.504Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -4500,7 +4500,7 @@
       },
       "venue": "Soldier Field",
       "network": "Netflix",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_FINAL",
       "key": "2:16:GB@CHI"
     },
     "2:16:BUF@DEN": {
