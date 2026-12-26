@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-26T19:17:13.550Z",
+  "savedAt": "2026-12-26T22:56:21.645Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -4500,7 +4500,7 @@
       },
       "venue": "Lucas Oil Stadium",
       "network": "NFL Net",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:16:CIN@IND"
     },
     "2:16:WAS@MIN": {
