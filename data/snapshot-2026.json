@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-25T21:26:32.504Z",
+  "savedAt": "2026-12-26T01:30:04.688Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -4483,6 +4483,26 @@
       "statusName": "STATUS_FINAL",
       "key": "2:15:NE@KC"
     },
+    "2:16:LAR@SEA": {
+      "ref": "401873143",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 16,
+      "kickoff": "2026-12-26T01:15:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "SEA",
+        "name": "Seattle Seahawks"
+      },
+      "away": {
+        "abbr": "LAR",
+        "name": "Los Angeles Rams"
+      },
+      "venue": "Lumen Field",
+      "network": "Fox",
+      "statusName": "STATUS_IN_PROGRESS",
+      "key": "2:16:LAR@SEA"
+    },
     "2:16:GB@CHI": {
       "ref": "401873141",
       "provider": "espn",
@@ -4520,28 +4540,8 @@
       },
       "venue": "Empower Field at Mile High",
       "network": "Netflix",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_FINAL",
       "key": "2:16:BUF@DEN"
-    },
-    "2:16:LAR@SEA": {
-      "ref": "401873143",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 16,
-      "kickoff": "2026-12-26T01:15:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "SEA",
-        "name": "Seattle Seahawks"
-      },
-      "away": {
-        "abbr": "LAR",
-        "name": "Los Angeles Rams"
-      },
-      "venue": "Lumen Field",
-      "network": "Fox",
-      "statusName": "STATUS_SCHEDULED",
-      "key": "2:16:LAR@SEA"
     },
     "2:16:HOU@PHI": {
       "ref": "401873140",
