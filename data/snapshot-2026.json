@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-27T16:28:39.565Z",
+  "savedAt": "2026-12-27T20:55:36.347Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -4500,7 +4500,7 @@
       },
       "venue": "Mercedes-Benz Stadium",
       "network": "CBS",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:16:TB@ATL"
     },
     "2:16:LAC@MIA": {
@@ -4520,7 +4520,7 @@
       },
       "venue": "Hard Rock Stadium",
       "network": "Fox",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:16:LAC@MIA"
     },
     "2:16:ARI@NO": {
@@ -4540,7 +4540,7 @@
       },
       "venue": "Caesars Superdome",
       "network": "Fox",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:16:ARI@NO"
     },
     "2:16:NE@NYJ": {
@@ -4560,7 +4560,7 @@
       },
       "venue": "MetLife Stadium",
       "network": "CBS",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:16:NE@NYJ"
     },
     "2:16:CAR@PIT": {
@@ -4580,7 +4580,7 @@
       },
       "venue": "Acrisure Stadium",
       "network": "Fox",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:16:CAR@PIT"
     },
     "2:16:CLE@BAL": {
@@ -4600,7 +4600,7 @@
       },
       "venue": "M&T Bank Stadium",
       "network": "CBS",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:16:CLE@BAL"
     },
     "2:16:TEN@LV": {
