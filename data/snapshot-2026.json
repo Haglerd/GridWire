@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-26T22:56:21.645Z",
+  "savedAt": "2026-12-27T02:19:35.230Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -4483,26 +4483,6 @@
       "statusName": "STATUS_FINAL",
       "key": "2:15:NE@KC"
     },
-    "2:16:CIN@IND": {
-      "ref": "401873145",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 16,
-      "kickoff": "2026-12-26T21:30:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "IND",
-        "name": "Indianapolis Colts"
-      },
-      "away": {
-        "abbr": "CIN",
-        "name": "Cincinnati Bengals"
-      },
-      "venue": "Lucas Oil Stadium",
-      "network": "NFL Net",
-      "statusName": "STATUS_IN_PROGRESS",
-      "key": "2:16:CIN@IND"
-    },
     "2:16:WAS@MIN": {
       "ref": "401873147",
       "provider": "espn",
@@ -4520,8 +4500,28 @@
       },
       "venue": "U.S. Bank Stadium",
       "network": "NFL Net",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:16:WAS@MIN"
+    },
+    "2:16:CIN@IND": {
+      "ref": "401873145",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 16,
+      "kickoff": "2026-12-26T21:30:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "IND",
+        "name": "Indianapolis Colts"
+      },
+      "away": {
+        "abbr": "CIN",
+        "name": "Cincinnati Bengals"
+      },
+      "venue": "Lucas Oil Stadium",
+      "network": "NFL Net",
+      "statusName": "STATUS_FINAL",
+      "key": "2:16:CIN@IND"
     },
     "2:16:HOU@PHI": {
       "ref": "401873140",
