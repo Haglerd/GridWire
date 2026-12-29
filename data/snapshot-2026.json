@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-29T02:11:24.978Z",
+  "savedAt": "2026-12-29T09:52:53.361Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -4483,26 +4483,6 @@
       "statusName": "STATUS_FINAL",
       "key": "2:15:NE@KC"
     },
-    "2:16:NYG@DET": {
-      "ref": "401873155",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 16,
-      "kickoff": "2026-12-29T01:15:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "DET",
-        "name": "Detroit Lions"
-      },
-      "away": {
-        "abbr": "NYG",
-        "name": "New York Giants"
-      },
-      "venue": "Ford Field",
-      "network": "ESPN",
-      "statusName": "STATUS_IN_PROGRESS",
-      "key": "2:16:NYG@DET"
-    },
     "2:16:HOU@PHI": {
       "ref": "401873140",
       "provider": "espn",
@@ -4802,6 +4782,26 @@
       "network": "NBC",
       "statusName": "STATUS_FINAL",
       "key": "2:16:JAX@DAL"
+    },
+    "2:16:NYG@DET": {
+      "ref": "401873155",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 16,
+      "kickoff": "2026-12-29T01:15:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "DET",
+        "name": "Detroit Lions"
+      },
+      "away": {
+        "abbr": "NYG",
+        "name": "New York Giants"
+      },
+      "venue": "Ford Field",
+      "network": "ESPN",
+      "statusName": "STATUS_FINAL",
+      "key": "2:16:NYG@DET"
     },
     "2:17:BAL@CIN": {
       "ref": "401873156",
