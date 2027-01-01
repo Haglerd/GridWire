@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2026-12-31T21:49:36.738Z",
+  "savedAt": "2027-01-01T02:28:37.179Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -4820,7 +4820,7 @@
       },
       "venue": "Paycor Stadium",
       "network": "Prime Video",
-      "statusName": "STATUS_SCHEDULED",
+      "statusName": "STATUS_IN_PROGRESS",
       "key": "2:17:BAL@CIN"
     },
     "2:17:WAS@JAX": {
