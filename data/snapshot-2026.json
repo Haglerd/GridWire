@@ -1,7 +1,7 @@
 {
   "seasonYear": 2026,
   "provider": "espn",
-  "savedAt": "2027-01-01T23:57:59.385Z",
+  "savedAt": "2027-01-02T05:44:01.339Z",
   "games": {
     "2:1:NE@SEA": {
       "ref": "401872656",
@@ -4803,26 +4803,6 @@
       "statusName": "STATUS_FINAL",
       "key": "2:16:NYG@DET"
     },
-    "2:17:BAL@CIN": {
-      "ref": "401873156",
-      "provider": "espn",
-      "seasonType": 2,
-      "week": 17,
-      "kickoff": "2027-01-01T01:15:00.000Z",
-      "timeTBD": false,
-      "home": {
-        "abbr": "CIN",
-        "name": "Cincinnati Bengals"
-      },
-      "away": {
-        "abbr": "BAL",
-        "name": "Baltimore Ravens"
-      },
-      "venue": "Paycor Stadium",
-      "network": "Prime Video",
-      "statusName": "STATUS_FINAL",
-      "key": "2:17:BAL@CIN"
-    },
     "2:17:WAS@JAX": {
       "ref": "401873160",
       "provider": "espn",
@@ -4862,6 +4842,26 @@
       "network": "Peacock",
       "statusName": "STATUS_SCHEDULED",
       "key": "2:17:KC@LAC"
+    },
+    "2:17:BAL@CIN": {
+      "ref": "401873156",
+      "provider": "espn",
+      "seasonType": 2,
+      "week": 17,
+      "kickoff": "2027-01-01T01:15:00.000Z",
+      "timeTBD": false,
+      "home": {
+        "abbr": "CIN",
+        "name": "Cincinnati Bengals"
+      },
+      "away": {
+        "abbr": "BAL",
+        "name": "Baltimore Ravens"
+      },
+      "venue": "Paycor Stadium",
+      "network": "Prime Video",
+      "statusName": "STATUS_FINAL",
+      "key": "2:17:BAL@CIN"
     },
     "2:17:NO@ATL": {
       "ref": "401873164",
